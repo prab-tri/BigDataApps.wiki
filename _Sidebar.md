@@ -11,3 +11,5 @@
 * [Path](https://github.com/prab-tri/BigDataApps/wiki#path-source-code-and-datasets)
 
 * [Tool Used](https://github.com/prab-tri/BigDataApps/wiki#tool-used)
+
+* [Code Snippets and details](https://github.com/prab-tri/BigDataApps/wiki#code-snippets-and-outcome)
