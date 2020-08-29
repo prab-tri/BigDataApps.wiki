@@ -4,7 +4,7 @@
 
 **This repo is created for UMKC graduate for class CS5542 Big Data Analytics and Applications**
 
-* Aim 
+* [Aim](https://github.com/prab-tri/BigDataApps/wiki#aim---we-have-to-do-3-basic-data-analysis-on-provided-datasets) 
 
 * Github Repo
 
