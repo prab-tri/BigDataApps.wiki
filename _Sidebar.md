@@ -12,4 +12,6 @@
 
 * [Tool Used](https://github.com/prab-tri/BigDataApps/wiki#tool-used)
 
+* [YouTube Video Link](https://www.youtube.com/watch?v=RDFZrfGEVJc&t)
+
 * [Code Snippets and details](https://github.com/prab-tri/BigDataApps/wiki#code-snippets-and-outcome)
