@@ -6,5 +6,5 @@
 
 * [Aim](https://github.com/prab-tri/BigDataApps/wiki#aim---we-have-to-do-3-basic-data-analysis-on-provided-datasets) 
 
-* Github Repo
+* [Github Repo](https://github.com/prab-tri/BigDataApps/wiki#github-repository)
 
