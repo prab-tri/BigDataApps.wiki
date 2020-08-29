@@ -20,6 +20,11 @@ We have to do 3 basic data analysis on provided datasets.
 
 ## **Tool used** 
 Google Colab
+
+## **YouTube video** 
+
+[YouTube Video](https://www.youtube.com/watch?v=RDFZrfGEVJc&t)
+
 ## **Code snippets and outcome** 
 Here is the code snippets and its result of initial data analysis.
 
