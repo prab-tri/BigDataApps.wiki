@@ -71,6 +71,25 @@ It tells that this is cancer data where M = malignant, B = benign.
 
 ![code11](https://github.com/prab-tri/BigDataApps/blob/master/Images/cd11.png)
 
+We use describe method to get basic statistical characteristics of each numerical features.
+Column diagnosis being type of object is not listed here. It gives us count, mean,
+standard deviation, min, max and %centile values for each numerical features.
+
+![code12](https://github.com/prab-tri/BigDataApps/blob/master/Images/cd12.png)
+
+We can also use describe method to include object and bool type columns.
+Here we have only one column as non numerical that is 'diagnosis'. It gives count, unique value, top and its frequency over dataset.
+
+![code13](https://github.com/prab-tri/BigDataApps/blob/master/Images/cd13.png)
+
+We observed mean value of each columns where diagnosis value is 'B'.
+
+![code14](https://github.com/prab-tri/BigDataApps/blob/master/Images/cd14.png)
+
+Here, We get mean value of each columns where diagnosis value is 'M'.
+
+![code15](https://github.com/prab-tri/BigDataApps/blob/master/Images/cd15.png)
+
 
 
 
